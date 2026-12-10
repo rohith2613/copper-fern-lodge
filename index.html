@@ -129,5 +129,20 @@
   Copper Fern Lodge is a fictional property used for software testing. Its booking page is a test account: please don't enter real card details.
 </footer>
 
+<!-- Dextr web chat: Copper Fern Lodge. Paste before </body> on every page where the chat should appear. -->
+<script src="https://code.dextr.ai/js/chatbot-1.0.5.min.js"></script>
+<script>
+  Chatbot.init({
+    apiUrl: "https://support-ops.dextr.ai/webhook/chat/copper_fern_lodge",
+    themeColor: "#b0602f",
+    textColor: "#ffffff",
+    backgroundColor: "#ffffff",
+    welcomeText: "Hi, I'm Danny from Copper Fern Lodge. Ask me about rooms, prices or your stay.",
+    chatBanner: {
+      text: "Hi, I'm Danny",
+      subtext: "Copper Fern Lodge. Ask me about rooms, prices or your stay."
+    }
+  });
+</script>
 </body>
 </html>
